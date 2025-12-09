@@ -1,0 +1,5 @@
+{
+  "name": "React Invoice Generator",
+  "description": "A user-friendly application to create, manage, and print professional invoices for small businesses. It features real-time calculations and a live preview.",
+  "requestFramePermissions": []
+}
